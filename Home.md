@@ -1,5 +1,6 @@
 ![CI for PHP versions](https://github.com/sektioneins/snuffleupagus/actions/workflows/builds.yml/badge.svg)
-![CI for Linux distributions](https://github.com/sektioneins/snuffleupagus/actions/workflows/distributions.yml/badge.svg)
+![CI for Linux distos PHP7](https://github.com/sektioneins/snuffleupagus/actions/workflows/distributions_php7.yml/badge.svg)
+![CI for Linux distos PHP8](https://github.com/sektioneins/snuffleupagus/actions/workflows/distributions_php8.yml/badge.svg)
 ![CI for CodeQL Analysis](https://github.com/sektioneins/snuffleupagus/actions/workflows/codeql-analysis.yml/badge.svg)
 
 ## About Snuffleupagus
